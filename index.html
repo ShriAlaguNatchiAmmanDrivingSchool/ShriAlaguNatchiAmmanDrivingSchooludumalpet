@@ -1,0 +1,1368 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL | Udumalpet</title>
+    <meta name="description" content="Modern driving training and complete RTO license services at Shri Alagu Natchiamman Driving School, Udumalpet, Tamil Nadu.">
+
+    <!-- Google Fonts: Outfit, Plus Jakarta Sans & Noto Sans Tamil -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Tamil:wght@400;500;600;700;800&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Tailwind Custom Configuration -->
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#F8F7F4',
+                        obsidian: {
+                            950: '#0B0C0E',
+                            900: '#111215',
+                            800: '#1C1E24',
+                            700: '#2A2D36',
+                        },
+                        crimson: {
+                            500: '#F43F5E',
+                            600: '#E11D48',
+                            700: '#BE123C',
+                            50: '#FFF1F2',
+                        },
+                        amberroad: {
+                            400: '#FBBF24',
+                            500: '#F59E0B',
+                            600: '#D97706',
+                            50: '#FFFBEB',
+                        },
+                        violetpro: {
+                            600: '#7C3AED',
+                            700: '#6D28D9',
+                            50: '#F5F3FF',
+                        },
+                        skypro: {
+                            500: '#0EA5E9',
+                            600: '#0284C7',
+                            50: '#F0F9FF',
+                        }
+                    },
+                    fontFamily: {
+                        display: ['"Outfit"', '"Noto Sans Tamil"', 'sans-serif'],
+                        sans: ['"Plus Jakarta Sans"', '"Noto Sans Tamil"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #F8F7F4;
+            color: #111215;
+            font-family: 'Plus Jakarta Sans', 'Noto Sans Tamil', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Floating Pill Glassmorphism */
+        .pill-glass {
+            background: rgba(255, 255, 255, 0.86);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+
+        /* Infinite Marquee Animation */
+        @keyframes marqueeScroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        .marquee-track {
+            display: flex;
+            width: max-content;
+            animation: marqueeScroll 28s linear infinite;
+        }
+        .marquee-track:hover {
+            animation-play-state: paused;
+        }
+
+        /* Bento Card Micro-Interaction */
+        .bento-card {
+            transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.28s ease;
+        }
+        .bento-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 22px 35px -10px rgba(17, 18, 21, 0.12);
+        }
+
+        /* Custom Checkbox Styling */
+        .doc-checkbox:checked + span {
+            text-decoration: line-through;
+            color: #71717A;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-crimson-600 selection:text-white">
+
+    <!-- =========================================================
+         1. FLOATING ROUNDED PILL HEADER (STICKY TOP)
+    ========================================================== -->
+    <div class="sticky top-0 z-50 px-3 sm:px-6 pt-3 sm:pt-4 pointer-events-none">
+        <header class="max-w-6xl mx-auto pill-glass border border-zinc-200/90 shadow-lg shadow-obsidian-900/5 rounded-full px-3 sm:px-5 py-2.5 pointer-events-auto">
+            <div class="flex items-center justify-between gap-2 sm:gap-4">
+                <!-- Compact Brand Badge -->
+                <a href="#top" class="flex items-center gap-2.5 min-w-0 group">
+                    <div class="w-10 h-10 rounded-full bg-obsidian-900 text-amberroad-400 flex items-center justify-center shrink-0 shadow-sm group-hover:bg-crimson-600 group-hover:text-white transition">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <circle cx="12" cy="12" r="9"></circle>
+                            <circle cx="12" cy="12" r="2.5"></circle>
+                            <path d="M12 14.5V21M3.5 10.5l6.2 1.2M20.5 10.5l-6.2 1.2"></path>
+                        </svg>
+                    </div>
+                    <div class="min-w-0">
+                        <div class="font-display font-extrabold text-xs sm:text-sm md:text-base tracking-tight text-obsidian-900 truncate"
+                             data-en="SHRI ALAGU NATCHIAMMAN"
+                             data-ta="ஸ்ரீ அழகு நாச்சியம்மன்">
+                            SHRI ALAGU NATCHIAMMAN
+                        </div>
+                        <div class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-crimson-600 truncate"
+                             data-en="Driving School • Udumalpet"
+                             data-ta="டிரைவிங் ஸ்கூல் • உடுமலை">
+                            Driving School • Udumalpet
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Desktop Nav Links -->
+                <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-zinc-700">
+                    <a href="#courses" class="hover:text-crimson-600 transition" data-en="Courses" data-ta="பயிற்சிகள்">Courses</a>
+                    <a href="#roadmap" class="hover:text-crimson-600 transition" data-en="Roadmap" data-ta="வழிமுறை">Roadmap</a>
+                    <a href="#documents" class="hover:text-crimson-600 transition" data-en="Documents" data-ta="ஆவணங்கள்">Documents</a>
+                    <a href="#location-map" class="hover:text-crimson-600 transition" data-en="Location & Map" data-ta="இருப்பிடம் & மேப்">Location & Map</a>
+                    <a href="#contact" class="hover:text-crimson-600 transition" data-en="Contact" data-ta="தொடர்பு">Contact</a>
+                </nav>
+
+                <!-- Right Controls: EN | தமிழ் Switcher + Crimson Call Main + Mobile Menu -->
+                <div class="flex items-center gap-2 shrink-0">
+                    <!-- Bilingual Pill Switcher -->
+                    <div class="inline-flex items-center bg-zinc-100 p-1 rounded-full border border-zinc-200">
+                        <button type="button" id="btnEn" onclick="setLanguage('en')"
+                                class="px-2.5 py-1 rounded-full text-xs font-extrabold transition cursor-pointer bg-obsidian-900 text-white">
+                            EN
+                        </button>
+                        <button type="button" id="btnTa" onclick="setLanguage('ta')"
+                                class="px-2.5 py-1 rounded-full text-xs font-extrabold transition cursor-pointer text-zinc-600 hover:text-obsidian-900">
+                            தமிழ்
+                        </button>
+                    </div>
+
+                    <!-- Crimson Call Main Button -->
+                    <a href="tel:+919944137941"
+                       class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-crimson-600 hover:bg-crimson-700 text-white font-bold text-xs sm:text-sm shadow-md shadow-crimson-600/25 transition">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+                        </svg>
+                        <span data-en="Call Main" data-ta="அழைக்கவும்">Call Main</span>
+                    </a>
+
+                    <!-- Mobile Hamburger -->
+                    <button id="mobileMenuBtn" type="button" aria-label="Toggle Menu"
+                            class="lg:hidden p-2 rounded-full bg-zinc-100 hover:bg-zinc-200 text-obsidian-900 transition">
+                        <svg id="iconOpen" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25h16.5"/>
+                        </svg>
+                        <svg id="iconClose" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Mobile Dropdown Drawer -->
+        <div id="mobileDrawer" class="hidden lg:hidden max-w-6xl mx-auto mt-2 bg-white border border-zinc-200 rounded-3xl p-4 shadow-xl pointer-events-auto space-y-1.5">
+            <a href="#courses" class="mob-link block px-4 py-2.5 rounded-2xl font-bold text-obsidian-900 hover:bg-crimson-50 hover:text-crimson-600" data-en="Courses" data-ta="பயிற்சிகள்">Courses</a>
+            <a href="#roadmap" class="mob-link block px-4 py-2.5 rounded-2xl font-bold text-obsidian-900 hover:bg-crimson-50 hover:text-crimson-600" data-en="Roadmap" data-ta="வழிமுறை">Roadmap</a>
+            <a href="#documents" class="mob-link block px-4 py-2.5 rounded-2xl font-bold text-obsidian-900 hover:bg-crimson-50 hover:text-crimson-600" data-en="Documents" data-ta="ஆவணங்கள்">Documents</a>
+            <a href="#location-map" class="mob-link block px-4 py-2.5 rounded-2xl font-bold text-obsidian-900 hover:bg-crimson-50 hover:text-crimson-600" data-en="Location & Map" data-ta="இருப்பிடம் & மேப்">Location & Map</a>
+            <a href="#contact" class="mob-link block px-4 py-2.5 rounded-2xl font-bold text-obsidian-900 hover:bg-crimson-50 hover:text-crimson-600" data-en="Contact" data-ta="தொடர்பு">Contact</a>
+            <div class="pt-2">
+                <a href="tel:+919944137941" class="flex items-center justify-center gap-2 w-full py-3 rounded-2xl bg-crimson-600 text-white font-bold">
+                    <span data-en="Call Main: 9944137941" data-ta="முதன்மை எண்: 9944137941">Call Main: 9944137941</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         2. ASYMMETRIC SPLIT HERO SECTION
+    ========================================================== -->
+    <section id="top" class="pt-8 pb-14 sm:pt-12 sm:pb-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+            <!-- Left Editorial Column (7 cols) -->
+            <div class="lg:col-span-7 space-y-6">
+                <!-- Location Pill -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amberroad-50 border border-amberroad-400/50 text-amberroad-600 font-extrabold text-xs tracking-wider uppercase">
+                    <span class="w-2 h-2 rounded-full bg-crimson-600 animate-ping"></span>
+                    <span data-en="UDUMALPET • DRIVING TRAINING & LICENSE SERVICES"
+                          data-ta="உடுமலைப்பேட்டை • ஓட்டுநர் பயிற்சி & உரிம சேவைகள்">
+                        UDUMALPET • DRIVING TRAINING & LICENSE SERVICES
+                    </span>
+                </div>
+
+                <!-- Editorial Display Headline -->
+                <h1 class="font-display text-4xl sm:text-5xl lg:text-[3.5rem] font-black text-obsidian-900 leading-[1.08] tracking-tight">
+                    <span data-en="SHRI ALAGU NATCHIAMMAN" data-ta="ஸ்ரீ அழகு நாச்சியம்மன்">SHRI ALAGU NATCHIAMMAN</span>
+                    <span class="block text-crimson-600 mt-1" data-en="DRIVING SCHOOL" data-ta="டிரைவிங் ஸ்கூல்">DRIVING SCHOOL</span>
+                </h1>
+
+                <!-- Punchy Subtitle -->
+                <p class="text-zinc-600 text-base sm:text-lg max-w-xl leading-relaxed font-medium"
+                   data-en="Drive with total road confidence. Expert two-wheeler, car, and heavy vehicle training paired with smooth LLR, permanent license, renewal, and badge support in Udumalpet."
+                   data-ta="முழு தன்னம்பிக்கையுடன் வாகனம் ஓட்டக் கற்றுக்கொள்ளுங்கள். உடுமலைப்பேட்டையில் இருசக்கர, கார் மற்றும் கனரக வாகனப் பயிற்சியுடன் LLR, நிரந்தர உரிமம், புதுப்பித்தல் மற்றும் பேட்ஜ் சேவைகள்.">
+                    Drive with total road confidence. Expert two-wheeler, car, and heavy vehicle training paired with smooth LLR, permanent license, renewal, and badge support in Udumalpet.
+                </p>
+
+                <!-- Dual Action Buttons -->
+                <div class="flex flex-col sm:flex-row gap-3.5 pt-1">
+                    <a href="https://wa.me/919944137941?text=Hello%20SHRI%20ALAGU%20NATCHIAMMAN%20DRIVING%20SCHOOL%2C%20I%20would%20like%20to%20enquire%20about%20driving%20training%20and%20license%20services."
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-crimson-600 hover:bg-crimson-700 text-white font-extrabold text-base shadow-xl shadow-crimson-600/25 transition transform hover:-translate-y-0.5">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                            <path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.16 1.6 5.98L0 24l6.24-1.64a11.9 11.9 0 005.82 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.42z"/>
+                        </svg>
+                        <span data-en="WhatsApp Enquiry" data-ta="வாட்ஸ்அப் விசாரணை">WhatsApp Enquiry</span>
+                    </a>
+
+                    <a href="tel:+919944137941"
+                       class="inline-flex items-center justify-center gap-2.5 px-7 py-4 rounded-2xl bg-obsidian-900 hover:bg-obsidian-800 text-white font-extrabold text-base shadow-lg transition transform hover:-translate-y-0.5">
+                        <svg class="w-5 h-5 text-amberroad-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>
+                        </svg>
+                        <span data-en="Call 9944137941" data-ta="அழைக்கவும் 9944137941">Call 9944137941</span>
+                    </a>
+                </div>
+
+                <!-- Compact Trust Highlights Bar -->
+                <div class="grid grid-cols-3 gap-3 pt-4 border-t border-zinc-200/80 max-w-xl">
+                    <div>
+                        <div class="font-display font-black text-xl sm:text-2xl text-obsidian-900">100%</div>
+                        <div class="text-xs font-semibold text-zinc-500" data-en="Dual-Control Safety" data-ta="டூயல்-கண்ட்ரோல் பாதுகாப்பு">Dual-Control Safety</div>
+                    </div>
+                    <div>
+                        <div class="font-display font-black text-xl sm:text-2xl text-crimson-600">RTO</div>
+                        <div class="text-xs font-semibold text-zinc-500" data-en="End-to-End Guidance" data-ta="முழுமையான வழிகாட்டுதல்">End-to-End Guidance</div>
+                    </div>
+                    <div>
+                        <div class="font-display font-black text-xl sm:text-2xl text-violetpro-700" data-en="Flexible" data-ta="வசதியான">Flexible</div>
+                        <div class="text-xs font-semibold text-zinc-500" data-en="Morning & Evening" data-ta="காலை & மாலை நேரங்கள்">Morning & Evening</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Interactive "Quick Course Selector" Card (5 cols) -->
+            <div class="lg:col-span-5 relative">
+                <!-- Subtle Colorful Glow Behind Card -->
+                <div class="absolute -inset-2 bg-gradient-to-tr from-crimson-600/25 via-amberroad-500/20 to-violetpro-600/25 rounded-[2.2rem] blur-2xl pointer-events-none"></div>
+
+                <div class="relative bg-obsidian-900 text-white rounded-[2rem] p-5 sm:p-6 border border-obsidian-700 shadow-2xl">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xs font-extrabold uppercase tracking-wider text-amberroad-400"
+                              data-en="Quick Course Selector"
+                              data-ta="விரைவு பயிற்சி தேர்வு">
+                            Quick Course Selector
+                        </span>
+                        <span class="px-2.5 py-1 rounded-full bg-obsidian-800 text-[11px] font-bold text-zinc-300 border border-obsidian-700">
+                            UDUMALPET
+                        </span>
+                    </div>
+
+                    <!-- Interactive Selector Tabs -->
+                    <div class="grid grid-cols-4 gap-1.5 bg-obsidian-950 p-1.5 rounded-2xl mb-5 border border-obsidian-800">
+                        <button type="button" onclick="selectHeroCourse('car')" id="heroTab-car"
+                                class="hero-tab py-2 px-1 rounded-xl text-[11px] sm:text-xs font-bold transition cursor-pointer bg-crimson-600 text-white">
+                            <span data-en="Car" data-ta="கார்">Car</span>
+                        </button>
+                        <button type="button" onclick="selectHeroCourse('bike')" id="heroTab-bike"
+                                class="hero-tab py-2 px-1 rounded-xl text-[11px] sm:text-xs font-bold transition cursor-pointer text-zinc-400 hover:text-white">
+                            <span data-en="2-Wheeler" data-ta="இருசக்கர">2-Wheeler</span>
+                        </button>
+                        <button type="button" onclick="selectHeroCourse('heavy')" id="heroTab-heavy"
+                                class="hero-tab py-2 px-1 rounded-xl text-[11px] sm:text-xs font-bold transition cursor-pointer text-zinc-400 hover:text-white">
+                            <span data-en="Heavy" data-ta="கனரக">Heavy</span>
+                        </button>
+                        <button type="button" onclick="selectHeroCourse('license')" id="heroTab-license"
+                                class="hero-tab py-2 px-1 rounded-xl text-[11px] sm:text-xs font-bold transition cursor-pointer text-zinc-400 hover:text-white">
+                            <span data-en="License" data-ta="உரிமம்">License</span>
+                        </button>
+                    </div>
+
+                    <!-- Dynamic SVG Stage -->
+                    <div id="heroCourseSvg" class="bg-obsidian-800/80 border border-obsidian-700 rounded-2xl p-4 mb-5 flex items-center justify-center min-h-[145px]">
+                        <!-- Populated by JS -->
+                    </div>
+
+                    <!-- Dynamic Course Info -->
+                    <div class="space-y-3 mb-5">
+                        <h3 id="heroCourseTitle" class="font-display text-xl font-extrabold text-white"></h3>
+                        <ul id="heroCoursePoints" class="space-y-2 text-xs sm:text-sm text-zinc-300">
+                            <!-- Populated by JS -->
+                        </ul>
+                    </div>
+
+                    <!-- One-Click Pre-Filled WhatsApp Button -->
+                    <a id="heroCourseWaBtn" href="#" target="_blank" rel="noopener noreferrer"
+                       class="w-full inline-flex items-center justify-center gap-2 py-3.5 px-4 rounded-xl bg-amberroad-500 hover:bg-amberroad-400 text-obsidian-950 font-extrabold text-sm transition shadow-lg">
+                        <span id="heroCourseBtnText"></span>
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/></svg>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =========================================================
+         3. FULL-WIDTH SCROLLING MARQUEE TICKER
+    ========================================================== -->
+    <div class="bg-obsidian-900 py-4 border-y border-obsidian-800 overflow-hidden select-none">
+        <div class="marquee-track flex items-center gap-8 text-white font-display font-bold text-sm sm:text-base tracking-wide uppercase">
+            <!-- Set 1 -->
+            <span class="flex items-center gap-8">
+                <span data-en="Two-Wheeler Training" data-ta="இருசக்கர வாகனப் பயிற்சி">Two-Wheeler Training</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-crimson-600"></span>
+                <span data-en="Four-Wheeler Car Training" data-ta="நான்கு சக்கர கார் பயிற்சி">Four-Wheeler Car Training</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amberroad-500"></span>
+                <span data-en="Combo Training" data-ta="காம்போ பயிற்சி">Combo Training</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-violetpro-600"></span>
+                <span data-en="Heavy Vehicle" data-ta="கனரக வாகனம்">Heavy Vehicle</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-skypro-500"></span>
+                <span data-en="LLR & Permanent License" data-ta="LLR & நிரந்தர உரிமம்">LLR & Permanent License</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-crimson-600"></span>
+                <span data-en="Renewal & Badge" data-ta="புதுப்பித்தல் & பேட்ஜ்">Renewal & Badge</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amberroad-500"></span>
+                <span data-en="Udumalpet" data-ta="உடுமலைப்பேட்டை">Udumalpet</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-crimson-600"></span>
+            </span>
+            <!-- Set 2 (Seamless Loop) -->
+            <span class="flex items-center gap-8" aria-hidden="true">
+                <span data-en="Two-Wheeler Training" data-ta="இருசக்கர வாகனப் பயிற்சி">Two-Wheeler Training</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-crimson-600"></span>
+                <span data-en="Four-Wheeler Car Training" data-ta="நான்கு சக்கர கார் பயிற்சி">Four-Wheeler Car Training</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amberroad-500"></span>
+                <span data-en="Combo Training" data-ta="காம்போ பயிற்சி">Combo Training</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-violetpro-600"></span>
+                <span data-en="Heavy Vehicle" data-ta="கனரக வாகனம்">Heavy Vehicle</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-skypro-500"></span>
+                <span data-en="LLR & Permanent License" data-ta="LLR & நிரந்தர உரிமம்">LLR & Permanent License</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-crimson-600"></span>
+                <span data-en="Renewal & Badge" data-ta="புதுப்பித்தல் & பேட்ஜ்">Renewal & Badge</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-amberroad-500"></span>
+                <span data-en="Udumalpet" data-ta="உடுமலைப்பேட்டை">Udumalpet</span>
+                <span class="w-2.5 h-2.5 rounded-full bg-crimson-600"></span>
+            </span>
+        </div>
+    </div>
+
+    <!-- =========================================================
+         4. COLORFUL ASYMMETRIC BENTO-GRID SERVICES SECTION
+    ========================================================== -->
+    <section id="courses" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto">
+            <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-12">
+                <div class="max-w-2xl">
+                    <span class="inline-block px-3.5 py-1 rounded-full bg-crimson-50 text-crimson-600 font-extrabold text-xs uppercase tracking-wider mb-3 border border-crimson-600/20"
+                          data-en="Training & RTO Services"
+                          data-ta="பயிற்சி & RTO சேவைகள்">
+                        Training & RTO Services
+                    </span>
+                    <h2 class="font-display text-3xl sm:text-4xl lg:text-5xl font-black text-obsidian-900 tracking-tight"
+                        data-en="Courses Built for Real Roads"
+                        data-ta="உண்மையான சாலைகளுக்கு ஏற்ற பயிற்சிகள்">
+                        Courses Built for Real Roads
+                    </h2>
+                </div>
+                <p class="text-zinc-600 text-sm sm:text-base max-w-md font-medium"
+                   data-en="Tap any card to enquire fee details and batch timings directly on WhatsApp (9944137941)."
+                   data-ta="கட்டண விவரங்கள் மற்றும் பயிற்சி நேரங்களுக்கு எந்தவொரு சேவையையும் தேர்ந்தெடுத்து வாட்ஸ்அப்பில் விசாரிக்கவும்.">
+                    Tap any card to enquire fee details and batch timings directly on WhatsApp (9944137941).
+                </p>
+            </div>
+
+            <!-- Asymmetric 12-Column Bento Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-5 sm:gap-6">
+
+                <!-- 1. Four-Wheeler Car Training (Featured Wide: 7 cols, Crimson Accent) -->
+                <div class="bento-card md:col-span-7 bg-crimson-50/70 border-2 border-crimson-600/25 rounded-[2rem] p-6 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-3 mb-5">
+                            <div class="w-14 h-14 rounded-2xl bg-crimson-600 text-white flex items-center justify-center shadow-lg shadow-crimson-600/30">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 13l2-5a2 2 0 011.9-1.3h10.2A2 2 0 0119 8l2 5M3 13v5a1 1 0 001 1h1a1 1 0 001-1v-1h12v1a1 1 0 001 1h1a1 1 0 001-1v-5M3 13h18"/>
+                                    <circle cx="7.5" cy="15.5" r="1.2"/><circle cx="16.5" cy="15.5" r="1.2"/>
+                                </svg>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-crimson-600 text-white text-xs font-extrabold uppercase tracking-wider" data-en="Most Popular" data-ta="அதிகம் விரும்பப்படுவது">Most Popular</span>
+                        </div>
+                        <h3 class="font-display text-2xl sm:text-3xl font-black text-obsidian-900 mb-2"
+                            data-en="Four-Wheeler Car Training"
+                            data-ta="நான்கு சக்கர (கார்) பயிற்சி">
+                            Four-Wheeler Car Training
+                        </h3>
+                        <p class="text-zinc-700 text-sm sm:text-base leading-relaxed mb-5"
+                           data-en="Master clutch control, steering judgment, reverse parking, Udumalpet city traffic, and highway driving in safe dual-control cars."
+                           data-ta="டூயல்-கண்ட்ரோல் கார்களில் கிளட்ச், ஸ்டியரிங், ரிவர்ஸ் பார்க்கிங், நகர போக்குவரத்து மற்றும் நெடுஞ்சாலை ஓட்டுநர் பயிற்சி.">
+                            Master clutch control, steering judgment, reverse parking, Udumalpet city traffic, and highway driving in safe dual-control cars.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 rounded-full bg-white text-xs font-bold text-obsidian-900 border border-crimson-600/15" data-en="Dual-Control Cars" data-ta="டூயல்-கண்ட்ரோல் கார்கள்">Dual-Control Cars</span>
+                            <span class="px-3 py-1 rounded-full bg-white text-xs font-bold text-obsidian-900 border border-crimson-600/15" data-en="Beginner & Ladies Friendly" data-ta="புதியவர் & பெண்களுக்கு ஏற்றது">Beginner & Ladies Friendly</span>
+                        </div>
+                    </div>
+                    <a href="https://wa.me/919944137941?text=Hello%20SHRI%20ALAGU%20NATCHIAMMAN%20DRIVING%20SCHOOL%2C%20I%20want%20to%20enquire%20fee%20details%20for%20Four-Wheeler%20Car%20Training."
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-2xl bg-crimson-600 hover:bg-crimson-700 text-white font-extrabold text-sm transition w-full sm:w-auto self-start">
+                        <span data-en="Enquire Fee on WhatsApp" data-ta="வாட்ஸ்அப்பில் கட்டணம் அறிய">Enquire Fee on WhatsApp</span>
+                        <span>→</span>
+                    </a>
+                </div>
+
+                <!-- 2. Two-Wheeler Training (5 cols, Amber Gold Accent) -->
+                <div class="bento-card md:col-span-5 bg-amberroad-50/80 border-2 border-amberroad-500/30 rounded-[2rem] p-6 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-amberroad-500 text-obsidian-950 flex items-center justify-center shadow-md mb-5">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                <circle cx="5.5" cy="17.5" r="3.5"/><circle cx="18.5" cy="17.5" r="3.5"/>
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 6h2l2.5 5.5M5.5 17.5L9 11h5l2.5 6.5M12 11V8h-2"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-2xl font-black text-obsidian-900 mb-2"
+                            data-en="Two-Wheeler Training"
+                            data-ta="இருசக்கர வாகனப் பயிற்சி">
+                            Two-Wheeler Training
+                        </h3>
+                        <p class="text-zinc-700 text-sm leading-relaxed mb-6"
+                           data-en="Confident balance, turning control, and '8' track practice for both gearless scooters and geared motorcycles."
+                           data-ta="ஸ்கூட்டர் மற்றும் கியர் பைக் ஓட்டுவதற்கு சமநிலை, திருப்பங்கள் மற்றும் '8' டிராக் பயிற்சி.">
+                            Confident balance, turning control, and '8' track practice for both gearless scooters and geared motorcycles.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/919944137941?text=Hello%20SHRI%20ALAGU%20NATCHIAMMAN%20DRIVING%20SCHOOL%2C%20I%20want%20to%20enquire%20fee%20details%20for%20Two-Wheeler%20Training."
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-2xl bg-amberroad-500 hover:bg-amberroad-600 text-obsidian-950 font-extrabold text-sm transition w-full">
+                        <span data-en="Enquire Fee on WhatsApp" data-ta="வாட்ஸ்அப்பில் கட்டணம் அறிய">Enquire Fee on WhatsApp</span>
+                        <span>→</span>
+                    </a>
+                </div>
+
+                <!-- 3. Heavy Vehicle Training (5 cols, Obsidian Charcoal Dark Card with Amber Accent) -->
+                <div class="bento-card md:col-span-5 bg-obsidian-900 text-white border border-obsidian-700 rounded-[2rem] p-6 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-amberroad-500/20 text-amberroad-400 border border-amberroad-500/30 flex items-center justify-center mb-5">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.129-.504 1.09-1.124a17.902 17.902 0 00-3.213-9.193 2.056 2.056 0 00-1.58-.86H14.25M16.5 18.75h-2.25m0-11.177v-.958c0-.568-.422-1.048-.987-1.106a48.554 48.554 0 00-10.026 0 1.106 1.106 0 00-.987 1.106v7.635m12-6.677v6.677m0 4.5v-4.5m0 0h-12"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-2xl font-black text-white mb-2"
+                            data-en="Heavy Vehicle Training"
+                            data-ta="கனரக வாகனப் பயிற்சி">
+                            Heavy Vehicle Training
+                        </h3>
+                        <p class="text-zinc-300 text-sm leading-relaxed mb-6"
+                           data-en="Commercial heavy motor vehicle training covering wide turns, mirror judgment, road discipline, and RTO test readiness."
+                           data-ta="கனரக வாகன ஓட்டுநர்களுக்கான திருப்பங்கள், கண்ணாடி பயன்பாடு, சாலை ஒழுக்கம் மற்றும் RTO தேர்வு தயாரிப்பு.">
+                            Commercial heavy motor vehicle training covering wide turns, mirror judgment, road discipline, and RTO test readiness.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/919944137941?text=Hello%20SHRI%20ALAGU%20NATCHIAMMAN%20DRIVING%20SCHOOL%2C%20I%20want%20to%20enquire%20fee%20details%20for%20Heavy%20Vehicle%20Training."
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-2xl bg-amberroad-500 hover:bg-amberroad-400 text-obsidian-950 font-extrabold text-sm transition w-full">
+                        <span data-en="Enquire Fee on WhatsApp" data-ta="வாட்ஸ்அப்பில் கட்டணம் அறிய">Enquire Fee on WhatsApp</span>
+                        <span>→</span>
+                    </a>
+                </div>
+
+                <!-- 4. Two + Four Wheeler Combo (Featured Wide: 7 cols, Violet Accent) -->
+                <div class="bento-card md:col-span-7 bg-violetpro-50/80 border-2 border-violetpro-600/25 rounded-[2rem] p-6 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center justify-between gap-3 mb-5">
+                            <div class="w-14 h-14 rounded-2xl bg-violetpro-700 text-white flex items-center justify-center shadow-lg shadow-violetpro-700/25">
+                                <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z"/>
+                                </svg>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-violetpro-700 text-white text-xs font-extrabold uppercase tracking-wider" data-en="Best Value Combo" data-ta="சிறந்த காம்போ">Best Value Combo</span>
+                        </div>
+                        <h3 class="font-display text-2xl sm:text-3xl font-black text-obsidian-900 mb-2"
+                            data-en="Two + Four Wheeler Combo"
+                            data-ta="இருசக்கர + நான்கு சக்கர காம்போ">
+                            Two + Four Wheeler Combo
+                        </h3>
+                        <p class="text-zinc-700 text-sm sm:text-base leading-relaxed mb-6"
+                           data-en="Learn both bike/scooter and car driving in one coordinated schedule with combined LLR and permanent driving license preparation."
+                           data-ta="இருசக்கர வாகனம் மற்றும் கார் ஆகிய இரண்டையும் ஒரே திட்டத்தில் கற்று, ஒருங்கிணைந்த உரிமத் தேர்விற்குத் தயாராகுங்கள்.">
+                            Learn both bike/scooter and car driving in one coordinated schedule with combined LLR and permanent driving license preparation.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/919944137941?text=Hello%20SHRI%20ALAGU%20NATCHIAMMAN%20DRIVING%20SCHOOL%2C%20I%20want%20to%20enquire%20fee%20details%20for%20Two%20%2B%20Four%20Wheeler%20Combo%20Training."
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 py-3.5 px-6 rounded-2xl bg-violetpro-700 hover:bg-violetpro-600 text-white font-extrabold text-sm transition w-full sm:w-auto self-start">
+                        <span data-en="Enquire Fee on WhatsApp" data-ta="வாட்ஸ்அப்பில் கட்டணம் அறிய">Enquire Fee on WhatsApp</span>
+                        <span>→</span>
+                    </a>
+                </div>
+
+                <!-- 5. LLR & Permanent License (6 cols, Sky Blue Accent) -->
+                <div class="bento-card md:col-span-6 bg-skypro-50/80 border-2 border-skypro-600/25 rounded-[2rem] p-6 sm:p-8 flex flex-col justify-between">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-skypro-600 text-white flex items-center justify-center shadow-md mb-5">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 9h3.75M15 12h3.75M15 15h3.75M4.5 19.5h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5zm6-10.125a1.875 1.875 0 11-3.75 0 1.875 1.875 0 013.75 0zm1.294 6.336a6.721 6.721 0 01-3.17.789 6.721 6.721 0 01-3.168-.789 3.376 3.376 0 016.338 0z"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-2xl font-black text-obsidian-900 mb-2"
+                            data-en="LLR & Permanent License"
+                            data-ta="LLR & நிரந்தர ஓட்டுநர் உரிமம்">
+                            LLR & Permanent License
+                        </h3>
+                        <p class="text-zinc-700 text-sm leading-relaxed mb-6"
+                           data-en="Complete online application guidance, document verification, slot booking, and Udumalpet RTO test support."
+                           data-ta="ஆன்லைன் விண்ணப்பம், ஆவணச் சரிபார்ப்பு, ஸ்லாட் முன்பதிவு மற்றும் உடுமலை RTO தேர்வு வழிகாட்டுதல்.">
+                            Complete online application guidance, document verification, slot booking, and Udumalpet RTO test support.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/919944137941?text=Hello%20SHRI%20ALAGU%20NATCHIAMMAN%20DRIVING%20SCHOOL%2C%20I%20want%20to%20enquire%20fee%20details%20for%20LLR%20%26%20Permanent%20License."
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-2xl bg-skypro-600 hover:bg-skypro-500 text-white font-extrabold text-sm transition w-full">
+                        <span data-en="Enquire Fee on WhatsApp" data-ta="வாட்ஸ்அப்பில் கட்டணம் அறிய">Enquire Fee on WhatsApp</span>
+                        <span>→</span>
+                    </a>
+                </div>
+
+                <!-- 6. License Renewal & Badge Service (6 cols, Coral/Rose Accent) -->
+                <div class="bento-card md:col-span-6 bg-white border-2 border-crimson-500/25 rounded-[2rem] p-6 sm:p-8 flex flex-col justify-between shadow-sm">
+                    <div>
+                        <div class="w-14 h-14 rounded-2xl bg-crimson-500 text-white flex items-center justify-center shadow-md mb-5">
+                            <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"/>
+                            </svg>
+                        </div>
+                        <h3 class="font-display text-2xl font-black text-obsidian-900 mb-2"
+                            data-en="License Renewal & Badge Service"
+                            data-ta="உரிமம் புதுப்பித்தல் & பேட்ஜ் சேவை">
+                            License Renewal & Badge Service
+                        </h3>
+                        <p class="text-zinc-700 text-sm leading-relaxed mb-6"
+                           data-en="Hassle-free driving license renewal assistance and commercial transport badge application support."
+                           data-ta="காலாவதியான ஓட்டுநர் உரிமத்தைப் புதுப்பித்தல் மற்றும் வணிக வாகன பேட்ஜ் (Badge) விண்ணப்ப சேவை.">
+                            Hassle-free driving license renewal assistance and commercial transport badge application support.
+                        </p>
+                    </div>
+                    <a href="https://wa.me/919944137941?text=Hello%20SHRI%20ALAGU%20NATCHIAMMAN%20DRIVING%20SCHOOL%2C%20I%20want%20to%20enquire%20fee%20details%20for%20License%20Renewal%20%26%20Badge%20Service."
+                       target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-2 py-3.5 px-5 rounded-2xl bg-obsidian-900 hover:bg-crimson-600 text-white font-extrabold text-sm transition w-full">
+                        <span data-en="Enquire Fee on WhatsApp" data-ta="வாட்ஸ்அப்பில் கட்டணம் அறிய">Enquire Fee on WhatsApp</span>
+                        <span>→</span>
+                    </a>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         5. INTERACTIVE 4-STEP LICENSE ROADMAP + DOCUMENT CHECKLIST
+    ========================================================== -->
+    <section id="roadmap" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8 bg-white border-y border-zinc-200/80">
+        <div class="max-w-7xl mx-auto">
+            <!-- 4-Step License Roadmap -->
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-violetpro-50 text-violetpro-700 font-extrabold text-xs uppercase tracking-wider mb-3 border border-violetpro-600/20"
+                      data-en="Your Path to Driving Freedom"
+                      data-ta="உங்கள் ஓட்டுநர் உரிமப் பயணம்">
+                    Your Path to Driving Freedom
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-black text-obsidian-900"
+                    data-en="4-Step License Roadmap"
+                    data-ta="4-படி ஓட்டுநர் உரிம வழிமுறை">
+                    4-Step License Roadmap
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 mb-16">
+                <!-- Step 1 -->
+                <div class="bg-ivory border border-zinc-200 rounded-3xl p-6 relative">
+                    <div class="w-10 h-10 rounded-2xl bg-crimson-600 text-white font-display font-black flex items-center justify-center mb-4">01</div>
+                    <h3 class="font-display text-lg font-extrabold text-obsidian-900 mb-1.5" data-en="Admission" data-ta="சேர்க்கை">Admission</h3>
+                    <p class="text-zinc-600 text-sm" data-en="Choose your vehicle course, flexible batch timing, and submit basic documents." data-ta="உங்கள் பயிற்சி, வசதியான நேரம் மற்றும் அடிப்படை ஆவணங்களைச் சமர்ப்பிக்கவும்.">Choose your vehicle course, flexible batch timing, and submit basic documents.</p>
+                </div>
+                <!-- Step 2 -->
+                <div class="bg-ivory border border-zinc-200 rounded-3xl p-6 relative">
+                    <div class="w-10 h-10 rounded-2xl bg-amberroad-500 text-obsidian-950 font-display font-black flex items-center justify-center mb-4">02</div>
+                    <h3 class="font-display text-lg font-extrabold text-obsidian-900 mb-1.5" data-en="LLR Process" data-ta="LLR செயல்முறை">LLR Process</h3>
+                    <p class="text-zinc-600 text-sm" data-en="We assist with Learner's License application, verification, and road sign basics." data-ta="பழகுநர் உரிமம் (LLR) விண்ணப்பம் மற்றும் சாலை விதிகளுக்கு வழிகாட்டுவோம்.">We assist with Learner's License application, verification, and road sign basics.</p>
+                </div>
+                <!-- Step 3 -->
+                <div class="bg-ivory border border-zinc-200 rounded-3xl p-6 relative">
+                    <div class="w-10 h-10 rounded-2xl bg-violetpro-700 text-white font-display font-black flex items-center justify-center mb-4">03</div>
+                    <h3 class="font-display text-lg font-extrabold text-obsidian-900 mb-1.5" data-en="Practical Driving" data-ta="செய்முறைப் பயிற்சி">Practical Driving</h3>
+                    <p class="text-zinc-600 text-sm" data-en="Daily hands-on road & track training with experienced instructors." data-ta="அனுபவம் வாய்ந்த பயிற்சியாளர்களுடன் தினசரி சாலை & டிராக் பயிற்சி.">Daily hands-on road & track training with experienced instructors.</p>
+                </div>
+                <!-- Step 4 -->
+                <div class="bg-ivory border border-zinc-200 rounded-3xl p-6 relative">
+                    <div class="w-10 h-10 rounded-2xl bg-skypro-600 text-white font-display font-black flex items-center justify-center mb-4">04</div>
+                    <h3 class="font-display text-lg font-extrabold text-obsidian-900 mb-1.5" data-en="Permanent License" data-ta="நிரந்தர உரிமம்">Permanent License</h3>
+                    <p class="text-zinc-600 text-sm" data-en="Complete your RTO driving test with confidence and receive your license." data-ta="தன்னம்பிக்கையுடன் RTO தேர்வை முடித்து உங்கள் நிரந்தர உரிமத்தைப் பெறுங்கள்.">Complete your RTO driving test with confidence and receive your license.</p>
+                </div>
+            </div>
+
+            <!-- Interactive Document Checklist Drawer -->
+            <div id="documents" class="max-w-4xl mx-auto bg-ivory border-2 border-zinc-200 rounded-[2rem] p-6 sm:p-8 shadow-sm">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
+                    <div>
+                        <h3 class="font-display text-2xl font-black text-obsidian-900"
+                            data-en="Interactive Document Checklist"
+                            data-ta="தேவையான ஆவணங்கள் சரிபார்ப்புப் பட்டியல்">
+                            Interactive Document Checklist
+                        </h3>
+                        <p class="text-zinc-600 text-sm"
+                           data-en="Tick off the documents you already have ready."
+                           data-ta="உங்களிடம் தயாராக உள்ள ஆவணங்களை டிக் செய்யவும்.">
+                            Tick off the documents you already have ready.
+                        </p>
+                    </div>
+                    <div id="docProgressBadge" class="inline-flex items-center px-3.5 py-1.5 rounded-full bg-obsidian-900 text-amberroad-400 text-xs font-extrabold self-start sm:self-auto">
+                        0 / 5 Ready
+                    </div>
+                </div>
+
+                <!-- Category Pills -->
+                <div class="flex flex-wrap gap-2 mb-6">
+                    <button type="button" onclick="renderDocChecklist('llr')" id="docPill-llr"
+                            class="doc-pill px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold transition cursor-pointer bg-crimson-600 text-white">
+                        <span data-en="LLR" data-ta="LLR (பழகுநர்)">LLR</span>
+                    </button>
+                    <button type="button" onclick="renderDocChecklist('permanent')" id="docPill-permanent"
+                            class="doc-pill px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold transition cursor-pointer bg-white text-zinc-700 border border-zinc-200 hover:border-obsidian-900">
+                        <span data-en="Permanent" data-ta="நிரந்தர உரிமம்">Permanent</span>
+                    </button>
+                    <button type="button" onclick="renderDocChecklist('renewal')" id="docPill-renewal"
+                            class="doc-pill px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold transition cursor-pointer bg-white text-zinc-700 border border-zinc-200 hover:border-obsidian-900">
+                        <span data-en="Renewal" data-ta="புதுப்பித்தல்">Renewal</span>
+                    </button>
+                    <button type="button" onclick="renderDocChecklist('badge')" id="docPill-badge"
+                            class="doc-pill px-4 py-2 rounded-full text-xs sm:text-sm font-extrabold transition cursor-pointer bg-white text-zinc-700 border border-zinc-200 hover:border-obsidian-900">
+                        <span data-en="Badge" data-ta="பேட்ஜ்">Badge</span>
+                    </button>
+                </div>
+
+                <!-- Dynamic Checklist Items Container -->
+                <div id="docChecklistContainer" class="space-y-3 mb-6">
+                    <!-- Populated by JS -->
+                </div>
+
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 pt-4 border-t border-zinc-200 text-xs sm:text-sm text-zinc-600">
+                    <span data-en="Need help verifying your documents? Call our Main Number." data-ta="ஆவணச் சரிபார்ப்பிற்கு உதவி தேவையா? முதன்மை எண்ணை அழைக்கவும்.">Need help verifying your documents? Call our Main Number.</span>
+                    <a href="tel:+919944137941" class="font-extrabold text-crimson-600 hover:underline">9944137941 →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         6. SPLIT DARK-MODE CONTACT, ADMISSION FORM & MAP HUB
+    ========================================================== -->
+    <section id="contact" class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto bg-obsidian-900 text-white rounded-[2.5rem] p-5 sm:p-10 lg:p-12 shadow-2xl border border-obsidian-800 space-y-10 lg:space-y-12">
+
+            <!-- 6A. INTERACTIVE GOOGLE MAPS DESIGN HUB -->
+            <div id="location-map" class="scroll-mt-28">
+                <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-6">
+                    <div>
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-crimson-600/20 text-crimson-500 font-extrabold text-xs uppercase tracking-wider mb-3 border border-crimson-600/30"
+                              data-en="Find Us on Google Maps"
+                              data-ta="கூகுள் மேப்பில் எங்களைக் காண">
+                            Find Us on Google Maps
+                        </span>
+                        <h2 class="font-display text-3xl sm:text-4xl font-black text-white"
+                            data-en="Visit Our Driving School in Udumalpet"
+                            data-ta="உடுமலைப்பேட்டையில் எங்கள் டிரைவிங் ஸ்கூலுக்கு வாருங்கள்">
+                            Visit Our Driving School in Udumalpet
+                        </h2>
+                    </div>
+                    <a href="https://maps.app.goo.gl/yd2ojCmc3MLVnrLaA" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 text-sm font-extrabold text-amberroad-400 hover:text-amberroad-300 transition self-start md:self-auto">
+                        <span data-en="Open Full Google Maps App" data-ta="முழு கூகுள் மேப்பில் திறக்க">Open Full Google Maps App</span>
+                        <span>↗</span>
+                    </a>
+                </div>
+
+                <!-- Sleek Custom-Styled Map Container with Subtle Crimson Glow -->
+                <div class="relative group">
+                    <div class="absolute -inset-1 bg-gradient-to-r from-crimson-600/30 via-amberroad-500/20 to-skypro-600/25 rounded-[30px] blur-lg opacity-75 pointer-events-none"></div>
+
+                    <div class="relative rounded-[28px] overflow-hidden border border-obsidian-700 bg-obsidian-950 shadow-2xl">
+                        <!-- Top Floating Toolbar Overlay -->
+                        <div class="absolute top-3 left-3 right-3 z-20 flex flex-wrap items-center justify-between gap-2 pointer-events-none">
+                            <!-- Live Pulsing Badge -->
+                            <div class="pointer-events-auto inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-obsidian-950/90 backdrop-blur-md border border-obsidian-700 text-[11px] sm:text-xs font-extrabold tracking-wider text-white shadow-lg">
+                                <span class="relative flex h-2.5 w-2.5">
+                                    <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-crimson-500 opacity-75"></span>
+                                    <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-crimson-600"></span>
+                                </span>
+                                <span data-en="LIVE GOOGLE MAP • UDUMALPET" data-ta="நேரலை கூகுள் மேப் • உடுமலைப்பேட்டை">LIVE GOOGLE MAP • UDUMALPET</span>
+                            </div>
+
+                            <!-- Map / Satellite Switcher + Reset Pin -->
+                            <div class="pointer-events-auto inline-flex items-center gap-1 p-1 rounded-full bg-obsidian-950/90 backdrop-blur-md border border-obsidian-700 shadow-lg">
+                                <button type="button" id="mapBtnRoad" onclick="setMapType('m')"
+                                        class="px-3 py-1.5 rounded-full text-xs font-extrabold transition cursor-pointer bg-crimson-600 text-white">
+                                    <span data-en="Map" data-ta="மேப்">Map</span>
+                                </button>
+                                <button type="button" id="mapBtnSat" onclick="setMapType('k')"
+                                        class="px-3 py-1.5 rounded-full text-xs font-extrabold transition cursor-pointer text-zinc-300 hover:text-white">
+                                    <span data-en="Satellite" data-ta="செயற்கைக்கோள்">Satellite</span>
+                                </button>
+                                <button type="button" onclick="resetMapPin()" title="Reset Pin"
+                                        class="inline-flex items-center gap-1 px-3 py-1.5 rounded-full text-xs font-extrabold text-amberroad-400 hover:bg-obsidian-800 transition cursor-pointer">
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.3" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99"/>
+                                    </svg>
+                                    <span class="hidden sm:inline" data-en="Reset Pin" data-ta="மீட்டமை">Reset Pin</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Real Embedded Interactive Google Maps Iframe -->
+                        <div class="w-full h-[360px] md:h-[450px] bg-obsidian-900">
+                            <iframe
+                                id="googleMapIframe"
+                                title="SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL Google Map"
+                                src="https://maps.google.com/maps?q=SHRI+ALAGU+NATCHIAMMAN+DRIVING+SCHOOL,+Main+Road,+Thinnapatti,+Tamil+Nadu+642122&t=m&z=16&ie=UTF8&iwloc=&output=embed"
+                                class="w-full h-full border-0"
+                                loading="lazy"
+                                referrerpolicy="no-referrer-when-downgrade"
+                                allowfullscreen>
+                            </iframe>
+                        </div>
+
+                        <!-- Floating Glassmorphic Google Place Info Card (Bottom-left overlay on Desktop, Stacked cleanly below on Mobile) -->
+                        <div class="md:absolute md:bottom-4 md:left-4 md:max-w-md z-20 bg-obsidian-950/92 backdrop-blur-xl border-t md:border border-obsidian-700/90 md:rounded-3xl p-5 shadow-2xl">
+                            <div class="flex items-start justify-between gap-3 mb-2">
+                                <div>
+                                    <h3 class="font-display font-black text-base sm:text-lg text-white leading-snug"
+                                        data-en="SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL"
+                                        data-ta="ஸ்ரீ அழகு நாச்சியம்மன் டிரைவிங் ஸ்கூல்">
+                                        SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL
+                                    </h3>
+                                    <p class="text-xs sm:text-sm text-zinc-300 mt-1"
+                                       data-en="Main Road, Thinnapatti, Udumalpet, Tamil Nadu 642122"
+                                       data-ta="மெயின் ரோடு, திண்ணப்பட்டி, உடுமலைப்பேட்டை, தமிழ்நாடு 642122">
+                                        Main Road, Thinnapatti, Udumalpet, Tamil Nadu 642122
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Highlights Row: Google Rating + Open 24 Hours -->
+                            <div class="flex flex-wrap items-center gap-2 my-3.5">
+                                <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amberroad-500/20 border border-amberroad-500/40 text-amberroad-400 text-xs font-extrabold">
+                                    <span>4.5 ★</span>
+                                    <span data-en="Google Rating" data-ta="கூகுள் மதிப்பீடு">Google Rating</span>
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-skypro-500/20 border border-skypro-500/40 text-skypro-400 text-xs font-extrabold">
+                                    <span class="w-1.5 h-1.5 rounded-full bg-skypro-400"></span>
+                                    <span data-en="Open 24 Hours" data-ta="24 மணி நேரமும் திறந்திருக்கும்">Open 24 Hours</span>
+                                </span>
+                            </div>
+
+                            <!-- Action Buttons: Get Directions, Copy Address, WhatsApp Share -->
+                            <div class="flex flex-wrap items-center gap-2">
+                                <a href="https://maps.app.goo.gl/yd2ojCmc3MLVnrLaA" target="_blank" rel="noopener noreferrer"
+                                   class="flex-1 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-crimson-600 hover:bg-crimson-700 text-white font-extrabold text-xs transition shadow-md shadow-crimson-600/25">
+                                    <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.4" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+                                    </svg>
+                                    <span data-en="Get Directions" data-ta="வழிமுறை">Get Directions</span>
+                                </a>
+
+                                <button type="button" onclick="copySchoolAddress()" id="copyAddrBtn"
+                                        class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-obsidian-800 hover:bg-obsidian-700 border border-obsidian-700 text-white font-bold text-xs transition cursor-pointer">
+                                    <svg class="w-3.5 h-3.5 text-amberroad-400" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 17.25v3.375c0 .621-.504 1.125-1.125 1.125h-9.75a1.125 1.125 0 01-1.125-1.125V7.875c0-.621.504-1.125 1.125-1.125H6.75a9.06 9.06 0 011.5.124m7.5 10.376h3.375c.621 0 1.125-.504 1.125-1.125V11.25c0-4.46-3.243-8.161-7.5-8.876a9.06 9.06 0 00-1.5-.124H9.375c-.621 0-1.125.504-1.125 1.125v3.5m7.5 10.375H9.375a1.125 1.125 0 01-1.125-1.125v-9.25m12 6.625v-1.875a3.375 3.375 0 00-3.375-3.375h-1.5a1.125 1.125 0 01-1.125-1.125v-1.5a3.375 3.375 0 00-3.375-3.375H9.75"/>
+                                    </svg>
+                                    <span id="copyAddrText" data-en="Copy Address" data-ta="முகவரி நகலெடு">Copy Address</span>
+                                </button>
+
+                                <a href="https://wa.me/?text=SHRI%20ALAGU%20NATCHIAMMAN%20DRIVING%20SCHOOL%2C%20Main%20Road%2C%20Thinnapatti%2C%20Udumalpet%2C%20Tamil%20Nadu%20642122%20-%20https%3A%2F%2Fmaps.app.goo.gl%2Fyd2ojCmc3MLVnrLaA"
+                                   target="_blank" rel="noopener noreferrer" title="Share Location on WhatsApp"
+                                   class="inline-flex items-center justify-center gap-1.5 px-3.5 py-2.5 rounded-xl bg-amberroad-500 hover:bg-amberroad-400 text-obsidian-950 font-extrabold text-xs transition">
+                                    <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.16 1.6 5.98L0 24l6.24-1.64a11.9 11.9 0 005.82 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.42z"/></svg>
+                                    <span data-en="Share" data-ta="பகிர்">Share</span>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6B. CONTACT NUMBERS + WHATSAPP ADMISSION FORM GRID -->
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 pt-4 border-t border-obsidian-800">
+
+                <!-- Left Side: 3 Phone Cards (6 cols) -->
+                <div class="lg:col-span-6 space-y-6 flex flex-col justify-between">
+                    <div>
+                        <span class="inline-block px-3.5 py-1 rounded-full bg-amberroad-500/15 text-amberroad-400 font-extrabold text-xs uppercase tracking-wider mb-3 border border-amberroad-500/30"
+                              data-en="Direct Contact Numbers"
+                              data-ta="நேரடி தொடர்பு எண்கள்">
+                            Direct Contact Numbers
+                        </span>
+                        <h3 class="font-display text-2xl sm:text-3xl font-black text-white mb-2"
+                            data-en="Talk to Us in Udumalpet"
+                            data-ta="உடுமலைப்பேட்டையில் எங்களைத் தொடர்பு கொள்ளுங்கள்">
+                            Talk to Us in Udumalpet
+                        </h3>
+                        <p class="text-zinc-400 text-sm sm:text-base mb-6"
+                           data-en="Call or WhatsApp our Main Number for immediate fee details, batch slots, and RTO license guidance."
+                           data-ta="கட்டண விவரங்கள், பயிற்சி நேரங்கள் மற்றும் RTO வழிகாட்டுதலுக்கு எங்கள் முதன்மை எண்ணைத் தொடர்பு கொள்ளுங்கள்.">
+                            Call or WhatsApp our Main Number for immediate fee details, batch slots, and RTO license guidance.
+                        </p>
+
+                        <!-- Main Number Card (Highlighted) -->
+                        <div class="bg-gradient-to-r from-crimson-600 to-crimson-700 rounded-3xl p-5 sm:p-6 mb-4 shadow-xl shadow-crimson-600/20">
+                            <div class="flex items-center justify-between gap-2 mb-2">
+                                <span class="px-3 py-1 rounded-full bg-obsidian-950 text-amberroad-400 text-[11px] font-extrabold uppercase tracking-wider"
+                                      data-en="MAIN NUMBER & WHATSAPP"
+                                      data-ta="முதன்மை எண் & வாட்ஸ்அப்">
+                                    MAIN NUMBER & WHATSAPP
+                                </span>
+                            </div>
+                            <div class="font-display text-3xl sm:text-4xl font-black tracking-wide mb-4">9944137941</div>
+                            <div class="grid grid-cols-2 gap-3">
+                                <a href="tel:+919944137941" class="py-3 px-4 rounded-xl bg-white text-obsidian-950 font-extrabold text-sm text-center hover:bg-zinc-100 transition" data-en="Call Main" data-ta="அழைக்கவும்">Call Main</a>
+                                <a href="https://wa.me/919944137941" target="_blank" rel="noopener noreferrer" class="py-3 px-4 rounded-xl bg-obsidian-950 text-amberroad-400 font-extrabold text-sm text-center hover:bg-obsidian-800 transition" data-en="WhatsApp" data-ta="வாட்ஸ்அப்">WhatsApp</a>
+                            </div>
+                        </div>
+
+                        <!-- Secondary Numbers -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <a href="tel:+919443371979" class="flex items-center justify-between p-4 rounded-2xl bg-obsidian-800 border border-obsidian-700 hover:border-amberroad-500 transition">
+                                <div>
+                                    <div class="text-[11px] font-bold text-zinc-400 uppercase" data-en="Alternate Number 1" data-ta="மாற்று எண் 1">Alternate Number 1</div>
+                                    <div class="font-display text-xl font-extrabold text-white">9443371979</div>
+                                </div>
+                                <span class="w-10 h-10 rounded-xl bg-obsidian-900 text-amberroad-400 flex items-center justify-center">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                                </span>
+                            </a>
+                            <a href="tel:+919500320029" class="flex items-center justify-between p-4 rounded-2xl bg-obsidian-800 border border-obsidian-700 hover:border-skypro-500 transition">
+                                <div>
+                                    <div class="text-[11px] font-bold text-zinc-400 uppercase" data-en="Alternate Number 2" data-ta="மாற்று எண் 2">Alternate Number 2</div>
+                                    <div class="font-display text-xl font-extrabold text-white">9500320029</div>
+                                </div>
+                                <span class="w-10 h-10 rounded-xl bg-obsidian-900 text-skypro-500 flex items-center justify-center">
+                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right Side: Modern WhatsApp Admission Enquiry Form (6 cols) -->
+                <div class="lg:col-span-6 bg-obsidian-800/70 border border-obsidian-700 rounded-3xl p-6 sm:p-8">
+                    <h3 class="font-display text-2xl font-black text-white mb-1.5"
+                        data-en="Quick Admission Enquiry"
+                        data-ta="விரைவு சேர்க்கை விசாரணை">
+                        Quick Admission Enquiry
+                    </h3>
+                    <p class="text-zinc-400 text-sm mb-6"
+                       data-en="Submit your details to open a pre-filled WhatsApp enquiry to 9944137941."
+                       data-ta="உங்கள் விவரங்களை நிரப்பி 9944137941 என்ற எண்ணிற்கு நேரடியாக வாட்ஸ்அப் அனுப்பவும்.">
+                        Submit your details to open a pre-filled WhatsApp enquiry to 9944137941.
+                    </p>
+
+                    <!-- On-Screen Validation / Confirmation Banner -->
+                    <div id="formBanner" class="hidden mb-5 p-4 rounded-2xl text-sm font-bold"></div>
+
+                    <form id="admissionForm" class="space-y-4" novalidate>
+                        <div>
+                            <label for="fullName" class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-1.5" data-en="Full Name *" data-ta="முழுப் பெயர் *">Full Name *</label>
+                            <input type="text" id="fullName" required placeholder="Enter your name"
+                                   class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-obsidian-700 text-white placeholder-zinc-500 font-medium focus:outline-none focus:border-amberroad-500">
+                        </div>
+
+                        <div>
+                            <label for="mobileNumber" class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-1.5" data-en="Mobile Number *" data-ta="மொபைல் எண் *">Mobile Number *</label>
+                            <input type="tel" id="mobileNumber" required maxlength="10" placeholder="10-digit mobile number"
+                                   class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-obsidian-700 text-white placeholder-zinc-500 font-medium focus:outline-none focus:border-amberroad-500">
+                        </div>
+
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                            <div>
+                                <label for="serviceSelect" class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-1.5" data-en="Select Service *" data-ta="சேவையைத் தேர்ந்தெடுக்கவும் *">Select Service *</label>
+                                <select id="serviceSelect" required
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-obsidian-700 text-white font-medium focus:outline-none focus:border-amberroad-500">
+                                    <option value="Four-Wheeler Car Training">Four-Wheeler Car Training</option>
+                                    <option value="Two-Wheeler Training">Two-Wheeler Training</option>
+                                    <option value="Two + Four Wheeler Combo">Two + Four Wheeler Combo</option>
+                                    <option value="Heavy Vehicle Training">Heavy Vehicle Training</option>
+                                    <option value="LLR & Permanent License">LLR & Permanent License</option>
+                                    <option value="License Renewal & Badge Service">License Renewal & Badge Service</option>
+                                </select>
+                            </div>
+
+                            <div>
+                                <label for="batchTiming" class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-1.5" data-en="Preferred Batch Timing *" data-ta="விருப்பமான பயிற்சி நேரம் *">Preferred Batch Timing *</label>
+                                <select id="batchTiming" required
+                                        class="w-full px-4 py-3.5 rounded-xl bg-obsidian-950 border border-obsidian-700 text-white font-medium focus:outline-none focus:border-amberroad-500">
+                                    <option value="Morning">Morning (காலை)</option>
+                                    <option value="Afternoon">Afternoon (மதியம்)</option>
+                                    <option value="Evening">Evening (மாலை)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label for="enquiryMsg" class="block text-xs font-bold uppercase tracking-wider text-zinc-300 mb-1.5" data-en="Message (Optional)" data-ta="கூடுதல் தகவல் (விருப்பமானது)">Message (Optional)</label>
+                            <textarea id="enquiryMsg" rows="2" placeholder="Any specific question..."
+                                      class="w-full px-4 py-3 rounded-xl bg-obsidian-950 border border-obsidian-700 text-white placeholder-zinc-500 font-medium focus:outline-none focus:border-amberroad-500"></textarea>
+                        </div>
+
+                        <button type="submit"
+                                class="w-full mt-2 py-4 px-6 rounded-2xl bg-crimson-600 hover:bg-crimson-700 text-white font-extrabold text-base shadow-lg shadow-crimson-600/25 transition cursor-pointer flex items-center justify-center gap-2">
+                            <span data-en="Send Enquiry on WhatsApp" data-ta="வாட்ஸ்அப்பில் விசாரணை அனுப்பவும்">Send Enquiry on WhatsApp</span>
+                            <span>→</span>
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         7. TWO-COLUMN MINIMAL FAQ ACCORDION (5 ITEMS)
+    ========================================================== -->
+    <section id="faq" class="py-16 sm:py-20 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-10">
+            <!-- Left Header -->
+            <div class="lg:col-span-4">
+                <span class="inline-block px-3.5 py-1 rounded-full bg-amberroad-50 text-amberroad-600 font-extrabold text-xs uppercase tracking-wider mb-3 border border-amberroad-500/25"
+                      data-en="FAQ"
+                      data-ta="கேள்விகள்">
+                    FAQ
+                </span>
+                <h2 class="font-display text-3xl sm:text-4xl font-black text-obsidian-900 mb-3"
+                    data-en="Quick Answers"
+                    data-ta="விரைவான பதில்கள்">
+                    Quick Answers
+                </h2>
+                <p class="text-zinc-600 text-sm sm:text-base"
+                   data-en="Everything you need to know about joining our driving school and RTO license process in Udumalpet."
+                   data-ta="உடுமலைப்பேட்டையில் எங்கள் ஓட்டுநர் பயிற்சி மற்றும் RTO உரிமம் குறித்த முக்கிய தகவல்கள்.">
+                    Everything you need to know about joining our driving school and RTO license process in Udumalpet.
+                </p>
+            </div>
+
+            <!-- Right Minimal Accordion -->
+            <div class="lg:col-span-8 divide-y divide-zinc-200 border-y border-zinc-200" id="faqList">
+                <!-- FAQ 1 -->
+                <div class="py-4">
+                    <button type="button" onclick="toggleFaq(0)" class="w-full flex items-center justify-between gap-4 text-left font-display font-bold text-base sm:text-lg text-obsidian-900 cursor-pointer">
+                        <span data-en="How do I know the course fees and start my training?" data-ta="பயிற்சி கட்டணம் மற்றும் சேர்க்கை விவரங்களை எப்படி அறிவது?">How do I know the course fees and start my training?</span>
+                        <span class="faq-plus text-2xl font-light text-crimson-600 transition-transform">+</span>
+                    </button>
+                    <div class="faq-ans hidden pt-3 text-zinc-600 text-sm sm:text-base leading-relaxed">
+                        <span data-en="Simply call or WhatsApp our Main Number 9944137941. We will share exact fee details for your chosen vehicle and help you book your preferred batch."
+                              data-ta="எங்கள் முதன்மை எண் 9944137941-ஐ அழைக்கவும் அல்லது வாட்ஸ்அப் செய்யவும். உங்கள் பயிற்சிக்கான கட்டண விவரங்களை உடனடியாகத் தெரிவிப்போம்.">
+                            Simply call or WhatsApp our Main Number 9944137941. We will share exact fee details for your chosen vehicle and help you book your preferred batch.
+                        </span>
+                    </div>
+                </div>
+                <!-- FAQ 2 -->
+                <div class="py-4">
+                    <button type="button" onclick="toggleFaq(1)" class="w-full flex items-center justify-between gap-4 text-left font-display font-bold text-base sm:text-lg text-obsidian-900 cursor-pointer">
+                        <span data-en="Are beginners and ladies given special attention?" data-ta="புதிதாகக் கற்றுக்கொள்பவர்கள் மற்றும் பெண்களுக்கு சிறப்புக் கவனம் உண்டா?">Are beginners and ladies given special attention?</span>
+                        <span class="faq-plus text-2xl font-light text-crimson-600 transition-transform">+</span>
+                    </button>
+                    <div class="faq-ans hidden pt-3 text-zinc-600 text-sm sm:text-base leading-relaxed">
+                        <span data-en="Yes! Our patient instructors use dual-control vehicles so first-time learners and women drivers can learn safely without road fear."
+                              data-ta="ஆம்! பொறுமையான பயிற்சியாளர்கள் மற்றும் டூயல்-கண்ட்ரோல் வாகனங்கள் மூலம் புதியவர்களும் பெண்களும் பயமின்றிப் பாதுகாப்பாகக் கற்றுக்கொள்ளலாம்.">
+                            Yes! Our patient instructors use dual-control vehicles so first-time learners and women drivers can learn safely without road fear.
+                        </span>
+                    </div>
+                </div>
+                <!-- FAQ 3 -->
+                <div class="py-4">
+                    <button type="button" onclick="toggleFaq(2)" class="w-full flex items-center justify-between gap-4 text-left font-display font-bold text-base sm:text-lg text-obsidian-900 cursor-pointer">
+                        <span data-en="Do you handle LLR and Permanent License RTO procedures?" data-ta="LLR மற்றும் நிரந்தர உரிம RTO நடைமுறைகளுக்கு உதவுவீர்களா?">Do you handle LLR and Permanent License RTO procedures?</span>
+                        <span class="faq-plus text-2xl font-light text-crimson-600 transition-transform">+</span>
+                    </button>
+                    <div class="faq-ans hidden pt-3 text-zinc-600 text-sm sm:text-base leading-relaxed">
+                        <span data-en="Yes, we provide complete guidance from LLR application and document checking to practical track practice and permanent license RTO testing."
+                              data-ta="ஆம், LLR விண்ணப்பம், ஆவணச் சரிபார்ப்பு, டிராக் பயிற்சி முதல் நிரந்தர உரிம RTO தேர்வு வரை முழு வழிகாட்டுதல் வழங்கப்படும்.">
+                            Yes, we provide complete guidance from LLR application and document checking to practical track practice and permanent license RTO testing.
+                        </span>
+                    </div>
+                </div>
+                <!-- FAQ 4 -->
+                <div class="py-4">
+                    <button type="button" onclick="toggleFaq(3)" class="w-full flex items-center justify-between gap-4 text-left font-display font-bold text-base sm:text-lg text-obsidian-900 cursor-pointer">
+                        <span data-en="What batch timings are available?" data-ta="என்னென்ன பயிற்சி நேரங்கள் உள்ளன?">What batch timings are available?</span>
+                        <span class="faq-plus text-2xl font-light text-crimson-600 transition-transform">+</span>
+                    </button>
+                    <div class="faq-ans hidden pt-3 text-zinc-600 text-sm sm:text-base leading-relaxed">
+                        <span data-en="We offer flexible Morning, Afternoon, and Evening slots suitable for students, working professionals, and homemakers."
+                              data-ta="மாணவர்கள், வேலைக்குச் செல்வோர் மற்றும் இல்லத்தரசிகளுக்கு ஏற்ற காலை, மதியம் மற்றும் மாலை நேரப் பயிற்சிகள் உள்ளன.">
+                            We offer flexible Morning, Afternoon, and Evening slots suitable for students, working professionals, and homemakers.
+                        </span>
+                    </div>
+                </div>
+                <!-- FAQ 5 -->
+                <div class="py-4">
+                    <button type="button" onclick="toggleFaq(4)" class="w-full flex items-center justify-between gap-4 text-left font-display font-bold text-base sm:text-lg text-obsidian-900 cursor-pointer">
+                        <span data-en="Can I renew my expired license or apply for a commercial badge?" data-ta="காலாவதியான உரிமத்தைப் புதுப்பிக்கவும் பேட்ஜ் பெறவும் முடியுமா?">Can I renew my expired license or apply for a commercial badge?</span>
+                        <span class="faq-plus text-2xl font-light text-crimson-600 transition-transform">+</span>
+                    </button>
+                    <div class="faq-ans hidden pt-3 text-zinc-600 text-sm sm:text-base leading-relaxed">
+                        <span data-en="Yes, we assist with driving license renewals as well as commercial transport badge applications. Bring your existing original license and Aadhaar."
+                              data-ta="ஆம், ஓட்டுநர் உரிமம் புதுப்பித்தல் மற்றும் வணிக வாகன பேட்ஜ் விண்ணப்பங்களுக்கு முழு உதவி வழங்கப்படும். பழைய அசல் உரிமம் மற்றும் ஆதார் கொண்டு வாருங்கள்.">
+                            Yes, we assist with driving license renewals as well as commercial transport badge applications. Bring your existing original license and Aadhaar.
+                        </span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- =========================================================
+         8. CLEAN FOOTER
+    ========================================================== -->
+    <footer class="bg-obsidian-950 text-zinc-400 pt-12 pb-24 sm:pb-12 px-4 sm:px-6 lg:px-8 border-t border-obsidian-800">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-obsidian-800">
+            <div>
+                <div class="font-display text-lg font-black text-white" data-en="SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL" data-ta="ஸ்ரீ அழகு நாச்சியம்மன் டிரைவிங் ஸ்கூல்">SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL</div>
+                <div class="text-xs sm:text-sm text-zinc-400 mt-1" data-en="Main Road, Thinnapatti, Udumalpet, Tamil Nadu 642122 • Main: 9944137941 | 9443371979 | 9500320029" data-ta="மெயின் ரோடு, திண்ணப்பட்டி, உடுமலைப்பேட்டை, தமிழ்நாடு 642122 • முதன்மை: 9944137941 | 9443371979 | 9500320029">Main Road, Thinnapatti, Udumalpet, Tamil Nadu 642122 • Main: 9944137941 | 9443371979 | 9500320029</div>
+            </div>
+            <div class="flex flex-wrap items-center gap-4 text-sm font-bold">
+                <a href="#courses" class="hover:text-white transition" data-en="Courses" data-ta="பயிற்சிகள்">Courses</a>
+                <a href="#roadmap" class="hover:text-white transition" data-en="Roadmap" data-ta="வழிமுறை">Roadmap</a>
+                <a href="#documents" class="hover:text-white transition" data-en="Documents" data-ta="ஆவணங்கள்">Documents</a>
+                <a href="https://maps.app.goo.gl/yd2ojCmc3MLVnrLaA" target="_blank" rel="noopener noreferrer" class="text-amberroad-400 hover:underline" data-en="Google Maps ↗" data-ta="கூகுள் மேப் ↗">Google Maps ↗</a>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto pt-6 text-xs text-zinc-500 flex flex-col sm:flex-row justify-between gap-2">
+            <span>© <span id="yearSpan"></span> SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL, Udumalpet.</span>
+            <span data-en="Safe Driving • Confident Future" data-ta="பாதுகாப்பான பயணம் • தன்னம்பிக்கை எதிர்காலம்">Safe Driving • Confident Future</span>
+        </div>
+    </footer>
+
+    <!-- =========================================================
+         COMPACT FLOATING BOTTOM-RIGHT ACTION DOCK (NO GREEN)
+    ========================================================== -->
+    <div class="fixed bottom-5 right-5 z-50 flex items-center gap-2.5 bg-obsidian-900/95 backdrop-blur-md p-2 rounded-full border border-obsidian-700 shadow-2xl">
+        <a href="tel:+919944137941" aria-label="Call Main 9944137941"
+           class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-crimson-600 hover:bg-crimson-700 text-white font-extrabold text-xs transition">
+            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/></svg>
+            <span data-en="Call Main" data-ta="அழைக்க">Call Main</span>
+        </a>
+        <a href="https://wa.me/919944137941?text=Hello%20SHRI%20ALAGU%20NATCHIAMMAN%20DRIVING%20SCHOOL%2C%20I%20would%20like%20to%20enquire."
+           target="_blank" rel="noopener noreferrer" aria-label="WhatsApp Enquiry"
+           class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full bg-amberroad-500 hover:bg-amberroad-400 text-obsidian-950 font-extrabold text-xs transition">
+            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M20.52 3.48A11.86 11.86 0 0012.06 0C5.47 0 .11 5.36.11 11.95c0 2.11.55 4.16 1.6 5.98L0 24l6.24-1.64a11.9 11.9 0 005.82 1.49h.01c6.59 0 11.95-5.36 11.95-11.95 0-3.19-1.24-6.19-3.5-8.42z"/></svg>
+            <span data-en="WhatsApp" data-ta="வாட்ஸ்அப்">WhatsApp</span>
+        </a>
+    </div>
+
+    <!-- =========================================================
+         INTERACTIVE JAVASCRIPT
+    ========================================================== -->
+    <script>
+        document.getElementById('yearSpan').textContent = new Date().getFullYear();
+
+        let currentLang = 'en';
+        let activeHeroCourse = 'car';
+        let activeDocTab = 'llr';
+
+        // ---------------------------------------------------------
+        // 1. Mobile Menu Toggle
+        // ---------------------------------------------------------
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const mobileDrawer = document.getElementById('mobileDrawer');
+        const iconOpen = document.getElementById('iconOpen');
+        const iconClose = document.getElementById('iconClose');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileDrawer.classList.toggle('hidden');
+            iconOpen.classList.toggle('hidden');
+            iconClose.classList.toggle('hidden');
+        });
+
+        document.querySelectorAll('.mob-link').forEach(link => {
+            link.addEventListener('click', () => {
+                mobileDrawer.classList.add('hidden');
+                iconOpen.classList.remove('hidden');
+                iconClose.classList.add('hidden');
+            });
+        });
+
+        // ---------------------------------------------------------
+        // 2. Hero Interactive "Quick Course Selector" Data & Logic
+        // ---------------------------------------------------------
+        const heroCourses = {
+            car: {
+                enTitle: 'Four-Wheeler Car Training',
+                taTitle: 'நான்கு சக்கர (கார்) பயிற்சி',
+                enPoints: ['Dual-control training vehicles for 100% safety', 'City traffic, reverse parking & highway practice', 'Ideal for complete beginners & ladies'],
+                taPoints: ['100% பாதுகாப்பிற்கான டூயல்-கண்ட்ரோல் கார்கள்', 'நகர போக்குவரத்து, பார்க்கிங் & நெடுஞ்சாலைப் பயிற்சி', 'புதியவர்கள் மற்றும் பெண்களுக்கு மிகவும் ஏற்றது'],
+                enBtn: 'Enquire Car Training on WhatsApp',
+                taBtn: 'கார் பயிற்சி கட்டணம் அறிய',
+                waText: 'Hello SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL, I would like to enquire about Four-Wheeler Car Training.',
+                svg: `<svg viewBox="0 0 300 120" class="w-full max-w-[260px] h-auto" fill="none"><path d="M25 102H275" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/><path d="M68 82L92 48C97 41 105 37 114 37H186C195 37 204 42 209 49L230 82H68Z" fill="#E11D48" stroke="#FDA4AF" stroke-width="2"/><path d="M52 82C52 75 58 69 65 69H236C246 69 254 77 254 87V94C254 97 251 99 248 99H58C55 99 52 97 52 94V82Z" fill="#BE123C" stroke="#FDA4AF" stroke-width="2"/><rect x="134" y="16" width="32" height="21" rx="5" fill="#F59E0B"/><text x="150" y="31" text-anchor="middle" fill="#111215" font-weight="900" font-size="14">L</text><circle cx="96" cy="98" r="14" fill="#111215" stroke="#F8F7F4" stroke-width="3.5"/><circle cx="210" cy="98" r="14" fill="#111215" stroke="#F8F7F4" stroke-width="3.5"/></svg>`
+            },
+            bike: {
+                enTitle: 'Two-Wheeler Training',
+                taTitle: 'இருசக்கர வாகனப் பயிற்சி',
+                enPoints: ['Both Gearless Scooter & Gear Bike training', 'Balance, clutch-gear coordination & traffic control', 'Complete "8" track RTO test practice'],
+                taPoints: ['ஸ்கூட்டர் மற்றும் கியர் பைக் பயிற்சி', 'சமநிலை, கியர் கட்டுப்பாடு & போக்குவரத்து விதிகள்', 'முழுமையான "8" டிராக் RTO தேர்வுப் பயிற்சி'],
+                enBtn: 'Enquire 2-Wheeler on WhatsApp',
+                taBtn: 'இருசக்கர பயிற்சி கட்டணம் அறிய',
+                waText: 'Hello SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL, I would like to enquire about Two-Wheeler Training.',
+                svg: `<svg viewBox="0 0 300 120" class="w-full max-w-[260px] h-auto" fill="none"><path d="M25 102H275" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/><circle cx="95" cy="84" r="18" fill="#111215" stroke="#F59E0B" stroke-width="4"/><circle cx="205" cy="84" r="18" fill="#111215" stroke="#F59E0B" stroke-width="4"/><path d="M95 84L135 50H178L205 84M135 50L122 32H106M178 50L192 30H208" stroke="#F8F7F4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><rect x="135" y="42" width="38" height="10" rx="5" fill="#E11D48"/></svg>`
+            },
+            heavy: {
+                enTitle: 'Heavy Vehicle Training',
+                taTitle: 'கனரக வாகனப் பயிற்சி',
+                enPoints: ['Professional heavy motor vehicle road training', 'Wide-turn judgment & commercial road discipline', 'Full preparation for heavy vehicle RTO test'],
+                taPoints: ['கனரக வாகனங்களுக்கான சிறப்பு சாலைப் பயிற்சி', 'திருப்பங்கள் மற்றும் வணிக சாலை ஒழுக்கம்', 'கனரக வாகன RTO தேர்விற்கு முழுத் தயாரிப்பு'],
+                enBtn: 'Enquire Heavy Vehicle on WhatsApp',
+                taBtn: 'கனரக பயிற்சி கட்டணம் அறிய',
+                waText: 'Hello SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL, I would like to enquire about Heavy Vehicle Training.',
+                svg: `<svg viewBox="0 0 300 120" class="w-full max-w-[260px] h-auto" fill="none"><path d="M25 102H275" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/><rect x="48" y="34" width="132" height="58" rx="8" fill="#6D28D9" stroke="#DDD6FE" stroke-width="2"/><path d="M180 50H226L244 72V92H180V50Z" fill="#F59E0B" stroke="#FEF3C7" stroke-width="2"/><rect x="192" y="57" width="28" height="15" rx="3" fill="#111215"/><circle cx="84" cy="94" r="13" fill="#111215" stroke="#F8F7F4" stroke-width="3.5"/><circle cx="152" cy="94" r="13" fill="#111215" stroke="#F8F7F4" stroke-width="3.5"/><circle cx="216" cy="94" r="13" fill="#111215" stroke="#F8F7F4" stroke-width="3.5"/></svg>`
+            },
+            license: {
+                enTitle: 'LLR, License, Renewal & Badge',
+                taTitle: 'LLR, உரிமம், புதுப்பித்தல் & பேட்ஜ்',
+                enPoints: ['New LLR & Permanent Driving License assistance', 'Timely Driving License Renewal support', 'Commercial Transport Badge application help'],
+                taPoints: ['புதிய LLR மற்றும் நிரந்தர ஓட்டுநர் உரிம வழிகாட்டுதல்', 'ஓட்டுநர் உரிமம் புதுப்பித்தல் சேவை', 'வணிக வாகன பேட்ஜ் (Badge) விண்ணப்ப உதவி'],
+                enBtn: 'Enquire License Service on WhatsApp',
+                taBtn: 'உரிம சேவை விவரம் அறிய',
+                waText: 'Hello SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL, I would like to enquire about LLR, License Renewal, or Badge Services.',
+                svg: `<svg viewBox="0 0 300 120" class="w-full max-w-[240px] h-auto" fill="none"><rect x="45" y="18" width="210" height="84" rx="14" fill="#0284C7" stroke="#BAE6FD" stroke-width="2.5"/><circle cx="92" cy="56" r="18" fill="#111215" stroke="#F59E0B" stroke-width="2.5"/><path d="M126 42H225M126 58H210M126 74H185" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round"/><rect x="68" y="82" width="48" height="8" rx="4" fill="#F59E0B"/></svg>`
+            }
+        };
+
+        function selectHeroCourse(key) {
+            activeHeroCourse = key;
+            const data = heroCourses[key];
+
+            // Update tab styles
+            document.querySelectorAll('.hero-tab').forEach(btn => {
+                btn.classList.remove('bg-crimson-600', 'text-white');
+                btn.classList.add('text-zinc-400');
+            });
+            const activeBtn = document.getElementById(`heroTab-${key}`);
+            activeBtn.classList.remove('text-zinc-400');
+            activeBtn.classList.add('bg-crimson-600', 'text-white');
+
+            // Update content
+            document.getElementById('heroCourseSvg').innerHTML = data.svg;
+            document.getElementById('heroCourseTitle').textContent = currentLang === 'en' ? data.enTitle : data.taTitle;
+            document.getElementById('heroCourseBtnText').textContent = currentLang === 'en' ? data.enBtn : data.taBtn;
+            document.getElementById('heroCourseWaBtn').href = `https://wa.me/919944137941?text=${encodeURIComponent(data.waText)}`;
+
+            const points = currentLang === 'en' ? data.enPoints : data.taPoints;
+            document.getElementById('heroCoursePoints').innerHTML = points.map(p =>
+                `<li class="flex items-start gap-2"><span class="text-amberroad-400 font-bold">✦</span><span>${p}</span></li>`
+            ).join('');
+        }
+
+        // ---------------------------------------------------------
+        // 3. Interactive Document Checklist Data & Logic
+        // ---------------------------------------------------------
+        const docData = {
+            llr: [
+                { en: 'Aadhaar Card (Original & Copy with mobile linked)', ta: 'ஆதார் அட்டை (அசல் & நகல், மொபைல் எண் இணைக்கப்பட்டது)' },
+                { en: 'Recent Passport Size Photos (4 copies)', ta: 'சமீபத்திய பாஸ்போர்ட் அளவு புகைப்படங்கள் (4 நகல்கள்)' },
+                { en: 'Age Proof (Birth Certificate / School TC / 10th Marksheet / PAN)', ta: 'வயது சான்று (பிறப்பு சான்றிதழ் / பள்ளி TC / 10-ஆம் வகுப்பு / PAN)' },
+                { en: 'Address Proof (Aadhaar / Voter ID / Ration Card)', ta: 'முகவரி சான்று (ஆதார் / வாக்காளர் அட்டை / குடும்ப அட்டை)' },
+                { en: 'Blood Group Report & Form 1A Medical (if age 40+)', ta: 'இரத்த வகை அறிக்கை & மருத்துவ சான்றிதழ் (40+ வயதிற்கு)' }
+            ],
+            permanent: [
+                { en: 'Valid Learner’s License (LLR) Copy', ta: 'செல்லுபடியாகும் பழகுநர் உரிமம் (LLR) நகல்' },
+                { en: 'Aadhaar Card (Original & Copy)', ta: 'ஆதார் அட்டை (அசல் & நகல்)' },
+                { en: 'Recent Passport Size Photos', ta: 'சமீபத்திய பாஸ்போர்ட் அளவு புகைப்படங்கள்' },
+                { en: 'Registered Mobile Number for RTO OTP', ta: 'RTO OTP-க்கான பதிவு செய்யப்பட்ட மொபைல் எண்' }
+            ],
+            renewal: [
+                { en: 'Original Existing Driving License', ta: 'அசல் பழைய ஓட்டுநர் உரிமம்' },
+                { en: 'Aadhaar Card (with active mobile number)', ta: 'ஆதார் அட்டை (மொபைல் எண்ணுடன்)' },
+                { en: 'Recent Passport Size Photographs', ta: 'சமீபத்திய பாஸ்போர்ட் அளவு புகைப்படங்கள்' },
+                { en: 'Medical Fitness Certificate (Form 1A if age 40+)', ta: 'மருத்துவ தகுதிச் சான்றிதழ் (40 வயதிற்கு மேற்பட்டவர்களுக்கு)' }
+            ],
+            badge: [
+                { en: 'Original Valid LMV Driving License', ta: 'செல்லுபடியாகும் அசல் LMV ஓட்டுநர் உரிமம்' },
+                { en: 'Aadhaar Card & Address Proof', ta: 'ஆதார் அட்டை & முகவரி சான்று' },
+                { en: 'Recent Passport Size Photographs', ta: 'சமீபத்திய பாஸ்போர்ட் அளவு புகைப்படங்கள்' },
+                { en: 'Medical Certificate (Form 1A)', ta: 'மருத்துவ சான்றிதழ் (Form 1A)' }
+            ]
+        };
+
+        function renderDocChecklist(tabKey) {
+            activeDocTab = tabKey;
+            document.querySelectorAll('.doc-pill').forEach(btn => {
+                btn.classList.remove('bg-crimson-600', 'text-white');
+                btn.classList.add('bg-white', 'text-zinc-700', 'border', 'border-zinc-200');
+            });
+            const activePill = document.getElementById(`docPill-${tabKey}`);
+            activePill.classList.remove('bg-white', 'text-zinc-700', 'border', 'border-zinc-200');
+            activePill.classList.add('bg-crimson-600', 'text-white');
+
+            const items = docData[tabKey];
+            const container = document.getElementById('docChecklistContainer');
+            container.innerHTML = items.map((item, idx) => `
+                <label class="flex items-start gap-3.5 p-3.5 rounded-2xl bg-white border border-zinc-200 hover:border-crimson-600/40 cursor-pointer transition">
+                    <input type="checkbox" onchange="updateDocProgress()" class="doc-checkbox mt-1 w-5 h-5 accent-crimson-600 rounded cursor-pointer">
+                    <span class="text-sm sm:text-base font-medium text-obsidian-900 transition">${currentLang === 'en' ? item.en : item.ta}</span>
+                </label>
+            `).join('');
+            updateDocProgress();
+        }
+
+        function updateDocProgress() {
+            const total = document.querySelectorAll('#docChecklistContainer .doc-checkbox').length;
+            const checked = document.querySelectorAll('#docChecklistContainer .doc-checkbox:checked').length;
+            const label = currentLang === 'en' ? 'Ready' : 'தயார்';
+            document.getElementById('docProgressBadge').textContent = `${checked} / ${total} ${label}`;
+        }
+
+        // ---------------------------------------------------------
+        // 4. Bilingual Switcher (EN | தமிழ்)
+        // ---------------------------------------------------------
+        function setLanguage(lang) {
+            currentLang = lang;
+            document.documentElement.lang = lang;
+
+            const btnEn = document.getElementById('btnEn');
+            const btnTa = document.getElementById('btnTa');
+            if (lang === 'en') {
+                btnEn.className = 'px-2.5 py-1 rounded-full text-xs font-extrabold transition cursor-pointer bg-obsidian-900 text-white';
+                btnTa.className = 'px-2.5 py-1 rounded-full text-xs font-extrabold transition cursor-pointer text-zinc-600 hover:text-obsidian-900';
+            } else {
+                btnTa.className = 'px-2.5 py-1 rounded-full text-xs font-extrabold transition cursor-pointer bg-obsidian-900 text-white';
+                btnEn.className = 'px-2.5 py-1 rounded-full text-xs font-extrabold transition cursor-pointer text-zinc-600 hover:text-obsidian-900';
+            }
+
+            document.querySelectorAll('[data-en][data-ta]').forEach(el => {
+                el.textContent = el.getAttribute(`data-${lang}`);
+            });
+
+            // Re-render dynamic widgets in chosen language
+            selectHeroCourse(activeHeroCourse);
+            renderDocChecklist(activeDocTab);
+        }
+
+        // ---------------------------------------------------------
+        // 5. Minimal FAQ Accordion
+        // ---------------------------------------------------------
+        function toggleFaq(idx) {
+            const answers = document.querySelectorAll('#faqList .faq-ans');
+            const pluses = document.querySelectorAll('#faqList .faq-plus');
+            answers.forEach((ans, i) => {
+                if (i === idx) {
+                    const isHidden = ans.classList.toggle('hidden');
+                    pluses[i].textContent = isHidden ? '+' : '−';
+                } else {
+                    ans.classList.add('hidden');
+                    pluses[i].textContent = '+';
+                }
+            });
+        }
+
+        // ---------------------------------------------------------
+        // 6. WhatsApp Admission Form Validation & Submission
+        // ---------------------------------------------------------
+        document.getElementById('admissionForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = document.getElementById('fullName').value.trim();
+            const mobile = document.getElementById('mobileNumber').value.trim();
+            const service = document.getElementById('serviceSelect').value;
+            const timing = document.getElementById('batchTiming').value;
+            const extraMsg = document.getElementById('enquiryMsg').value.trim();
+            const banner = document.getElementById('formBanner');
+
+            if (!name || !/^[6-9]\d{9}$/.test(mobile)) {
+                banner.className = 'mb-5 p-4 rounded-2xl text-sm font-bold bg-crimson-600/20 border border-crimson-500 text-crimson-200';
+                banner.textContent = currentLang === 'en'
+                    ? 'Please enter your full name and a valid 10-digit mobile number.'
+                    : 'தயவுசெய்து உங்கள் முழுப் பெயர் மற்றும் சரியான 10 இலக்க மொபைல் எண்ணை உள்ளிடவும்.';
+                banner.classList.remove('hidden');
+                return;
+            }
+
+            let msg = `Hello SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL,%0A%0A*Admission Enquiry*%0A• Name: ${encodeURIComponent(name)}%0A• Mobile: ${encodeURIComponent(mobile)}%0A• Service: ${encodeURIComponent(service)}%0A• Preferred Batch: ${encodeURIComponent(timing)}`;
+            if (extraMsg) {
+                msg += `%0A• Message: ${encodeURIComponent(extraMsg)}`;
+            }
+
+            banner.className = 'mb-5 p-4 rounded-2xl text-sm font-bold bg-amberroad-500/20 border border-amberroad-400 text-amberroad-300';
+            banner.textContent = currentLang === 'en'
+                ? 'Success! Opening WhatsApp to send your enquiry to Main Number 9944137941...'
+                : 'நன்றி! உங்கள் விசாரணையை 9944137941-க்கு அனுப்ப வாட்ஸ்அப் திறக்கப்படுகிறது...';
+            banner.classList.remove('hidden');
+
+            window.open(`https://wa.me/919944137941?text=${msg}`, '_blank', 'noopener,noreferrer');
+        });
+
+        // ---------------------------------------------------------
+        // 7. Interactive Google Map Controls (Map/Satellite, Reset, Copy Address)
+        // ---------------------------------------------------------
+        const MAP_QUERY = 'SHRI+ALAGU+NATCHIAMMAN+DRIVING+SCHOOL,+Main+Road,+Thinnapatti,+Tamil+Nadu+642122';
+        let currentMapType = 'm';
+
+        function setMapType(type) {
+            currentMapType = type;
+            const iframe = document.getElementById('googleMapIframe');
+            iframe.src = `https://maps.google.com/maps?q=${MAP_QUERY}&t=${type}&z=16&ie=UTF8&iwloc=&output=embed`;
+
+            const btnRoad = document.getElementById('mapBtnRoad');
+            const btnSat = document.getElementById('mapBtnSat');
+            if (type === 'm') {
+                btnRoad.className = 'px-3 py-1.5 rounded-full text-xs font-extrabold transition cursor-pointer bg-crimson-600 text-white';
+                btnSat.className = 'px-3 py-1.5 rounded-full text-xs font-extrabold transition cursor-pointer text-zinc-300 hover:text-white';
+            } else {
+                btnSat.className = 'px-3 py-1.5 rounded-full text-xs font-extrabold transition cursor-pointer bg-crimson-600 text-white';
+                btnRoad.className = 'px-3 py-1.5 rounded-full text-xs font-extrabold transition cursor-pointer text-zinc-300 hover:text-white';
+            }
+        }
+
+        function resetMapPin() {
+            const iframe = document.getElementById('googleMapIframe');
+            iframe.src = `https://maps.google.com/maps?q=${MAP_QUERY}&t=${currentMapType}&z=16&ie=UTF8&iwloc=&output=embed`;
+        }
+
+        function copySchoolAddress() {
+            const addressText = 'SHRI ALAGU NATCHIAMMAN DRIVING SCHOOL, Main Road, Thinnapatti, Udumalpet, Tamil Nadu 642122';
+            const tempInput = document.createElement('textarea');
+            tempInput.value = addressText;
+            document.body.appendChild(tempInput);
+            tempInput.select();
+            document.execCommand('copy');
+            document.body.removeChild(tempInput);
+
+            const copyTextEl = document.getElementById('copyAddrText');
+            copyTextEl.textContent = currentLang === 'en' ? 'Copied!' : 'நகலெடுக்கப்பட்டது!';
+            setTimeout(() => {
+                copyTextEl.textContent = currentLang === 'en' ? 'Copy Address' : 'முகவரி நகலெடு';
+            }, 2000);
+        }
+
+        // Initialize dynamic sections on load
+        selectHeroCourse('car');
+        renderDocChecklist('llr');
+    </script>
+</body>
+</html>
